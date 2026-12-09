@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | ChEGSA - Texas A&M</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="main-header">
+    <nav class="menu-ribbon" id="main-nav">
+        <div class="container nav-wrapper">
+            <!-- Logo now inside the nav ribbon -->
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA Logo" class="main-logo">
+            </a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item"><a href="index.html">Home</a></li>
+                        <li class="nav-item has-dropdown"><a href="about.html">About Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="about.html#mission">Our Mission</a></li>
+                                <li><a href="about.html#leadership">Leadership</a></li>
+                                <li><a href="about.html#advisory">Advisory Committee</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown"><a href="blog.html">Blog <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="blog.html#student-spotlights">Student Spotlights</a></li>
+                                <li><a href="blog.html#alumni-highlights">Alumni Highlights</a></li>
+                                <li><a href="blog.html#newsletter">Newsletter</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item active has-dropdown"><a href="events.html">Events <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="#upcoming">Events</a></li>
+                                <li><a href="#calendar">Calendar</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown"><a href="symposium.html">Symposium <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="symposium.html#current">Current Symposium</a></li>
+                                <li><a href="symposium.html#info">Event Info</a></li>
+                                <li><a href="symposium.html#past">Past Symposiums</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown"><a href="resources.html">Resources <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="resources.html#current-students">Current Students</a></li>
+                                <li><a href="resources.html#prospective">Prospective Students</a></li>
+                                <li><a href="resources.html#faculty">Faculty & Staff</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+        </div>
+    </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('assets/images/events-banner.jpg');">
+        <div class="banner-overlay"></div>
+        <div class="container">
+            <h1>Events</h1>
+            <p>Stay updated with upcoming and past ChEGSA events</p>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="upcoming" class="section">
+        <div class="container">
+
+            <!-- Filter Bar -->
+            <div class="events-filter-bar">
+                <div class="events-filter-status">
+                    <button type="button" class="ef-status-btn active" data-status="all">All <span class="ef-count" id="countAll">7</span></button>
+                    <button type="button" class="ef-status-btn" data-status="upcoming">Upcoming <span class="ef-count" id="countUpcoming">0</span></button>
+                    <button type="button" class="ef-status-btn" data-status="past">Past <span class="ef-count" id="countPast">0</span></button>
+                </div>
+                <div class="events-filter-category">
+                    <button type="button" class="ef-cat-btn active" data-category="all">All</button>
+                    <button type="button" class="ef-cat-btn" data-category="symposium">Symposiums</button>
+                    <button type="button" class="ef-cat-btn" data-category="social">Social Events</button>
+                    <button type="button" class="ef-cat-btn" data-category="professional">Seminars</button>
+                </div>
+            </div>
+
+            <!-- Events Card Grid — ordered latest to oldest -->
+            <div class="events-card-grid" id="eventsGrid">
+
+                <!-- ChEGSA Research Symposium 2027 — May 14, 2027 -->
+                <div class="event-card" data-category="symposium" data-date="2027-05-14">
+                    <div class="event-card-poster symposium-poster">
+                        <div class="event-card-icon"><i class="fas fa-atom"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">MAY</span>
+                            <span class="ecd-day">14</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar symposium-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label symposium-label">Symposium</span>
+                        <h3 class="event-card-title">ChEGSA Research Symposium 2027</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 8:00 AM - 6:30 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> TBD</p>
+                        </div>
+                        <p class="event-card-desc">Annual research symposium featuring student presentations and keynote speakers.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="symposium.html" class="btn btn-sm btn-primary event-card-btn">Symposium Details</a>
+                    </div>
+                </div>
+
+                <!-- COMMENTED OUT: No flyer images available
+                <div class="event-card" data-category="social" data-date="2027-04-23">
+                    <div class="event-card-poster social-poster">
+                        <div class="event-card-icon"><i class="fas fa-volleyball-ball"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">APR</span>
+                            <span class="ecd-day">23</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Grad Student Recreation</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> TBD</p>
+                            <p><i class="fas fa-map-marker-alt"></i> TBD</p>
+                        </div>
+                        <p class="event-card-desc">End-of-year recreation and unwinding session.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="social" data-date="2027-03-26">
+                    <div class="event-card-poster social-poster">
+                        <div class="event-card-icon"><i class="fas fa-seedling"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">MAR</span>
+                            <span class="ecd-day">26</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Spring Themed Social</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 5:30 PM - 8:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> TBD</p>
+                        </div>
+                        <p class="event-card-desc">Themed social event to celebrate the spring season.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="professional" data-date="2027-02-22">
+                    <div class="event-card-poster professional-poster">
+                        <div class="event-card-icon"><i class="fas fa-handshake"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">FEB</span>
+                            <span class="ecd-day">22</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar professional-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label professional-label">Seminar</span>
+                        <h3 class="event-card-title">Grad Student Invitational</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> TBD</p>
+                            <p><i class="fas fa-map-marker-alt"></i> TBD</p>
+                        </div>
+                        <p class="event-card-desc">Invitational event for graduate students to network and present.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="professional" data-date="2027-02-08">
+                    <div class="event-card-poster professional-poster">
+                        <div class="event-card-icon"><i class="fas fa-industry"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">FEB</span>
+                            <span class="ecd-day">08</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar professional-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label professional-label">Seminar</span>
+                        <h3 class="event-card-title">Speaker / Industry Talk</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> TBD</p>
+                            <p><i class="fas fa-map-marker-alt"></i> TBD</p>
+                        </div>
+                        <p class="event-card-desc">Industry speaker sharing insights and career advice.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="social" data-date="2027-01-27">
+                    <div class="event-card-poster social-poster">
+                        <div class="event-card-icon"><i class="fas fa-mug-hot"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">JAN</span>
+                            <span class="ecd-day">27</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Winter Welcome Social</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 5:30 PM - 8:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> JEB Lobby</p>
+                        </div>
+                        <p class="event-card-desc">Welcome back social to kick off the spring semester.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="social" data-date="2026-12-11">
+                    <div class="event-card-poster social-poster">
+                        <div class="event-card-icon"><i class="fas fa-snowflake"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">DEC</span>
+                            <span class="ecd-day">11</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Grad Student Recreation</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> TBD</p>
+                            <p><i class="fas fa-map-marker-alt"></i> TBD</p>
+                        </div>
+                        <p class="event-card-desc">End-of-semester recreation after final exams.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+                END COMMENTED OUT -->
+
+                <!-- Stress Buster — Dec 7, 2026 -->
+                <div class="event-card" data-category="social" data-date="2026-12-07">
+                    <div class="event-card-poster">
+                        <img src="assets/images/events/stress-buster.jpg" alt="Stress Buster" class="event-card-poster-img">
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">DEC</span>
+                            <span class="ecd-day">07</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Stress Buster</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 2:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> JEB Grad Lounge</p>
+                        </div>
+                        <p class="event-card-desc">Espresso, ice cream & soda floats — take a break before finals!</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <!-- COMMENTED OUT: No flyer images available
+                <div class="event-card" data-category="professional" data-date="2026-11-16">
+                    <div class="event-card-poster professional-poster">
+                        <div class="event-card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">NOV</span>
+                            <span class="ecd-day">16</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar professional-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label professional-label">Seminar</span>
+                        <h3 class="event-card-title">Alumni Speaker Session</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> TBD</p>
+                            <p><i class="fas fa-map-marker-alt"></i> TBD</p>
+                        </div>
+                        <p class="event-card-desc">Hear from ChEGSA alumni about their career journeys.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="social" data-date="2026-10-29">
+                    <div class="event-card-poster social-poster">
+                        <div class="event-card-icon"><i class="fas fa-ghost"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">OCT</span>
+                            <span class="ecd-day">29</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Halloween Social</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 6:00 PM - 8:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Grad Lounge</p>
+                        </div>
+                        <p class="event-card-desc">Costumes, treats, and spooky fun at the Grad Lounge!</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+                END COMMENTED OUT -->
+
+                <!-- Industry Series - Albemarle — Oct 23, 2026 -->
+                <div class="event-card" data-category="professional" data-date="2026-10-23">
+                    <div class="event-card-poster">
+                        <img src="assets/images/events/industry-series-albemarle.jpg" alt="Industry Series - Albemarle" class="event-card-poster-img">
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">OCT</span>
+                            <span class="ecd-day">23</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar professional-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label professional-label">Seminar</span>
+                        <h3 class="event-card-title">Industry Series: From Molecule to Market</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 5:00 PM - 7:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> JEB 256</p>
+                        </div>
+                        <p class="event-card-desc">Dr. Kyle Bodine (VP, Albemarle) on commercializing next-gen flame retardants.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <!-- COMMENTED OUT: No flyer image available
+                <div class="event-card" data-category="professional" data-date="2026-10-05">
+                    <div class="event-card-poster professional-poster">
+                        <div class="event-card-icon"><i class="fas fa-microphone-alt"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">OCT</span>
+                            <span class="ecd-day">05</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar professional-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label professional-label">Seminar</span>
+                        <h3 class="event-card-title">AbbVie Speaker Session</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 5:00 PM - 6:30 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> ZACH 297</p>
+                        </div>
+                        <p class="event-card-desc">Industry speaker session hosted by AbbVie.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+                END COMMENTED OUT -->
+
+                <!-- Grad Student Recreation (Sep) — Sep 30, 2026 -->
+                <div class="event-card" data-category="social" data-date="2026-09-30">
+                    <div class="event-card-poster">
+                        <img src="assets/images/events/sports-social.jpg" alt="Grad Student Recreation" class="event-card-poster-img">
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">SEP</span>
+                            <span class="ecd-day">30</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Grad Student Recreation</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 5:30 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Student Rec Center, Court 9</p>
+                        </div>
+                        <p class="event-card-desc">Soccer, dodgeball, court games — an evening of friendly competition.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <!-- COMMENTED OUT: No flyer images available
+                <div class="event-card" data-category="social" data-date="2026-09-25">
+                    <div class="event-card-poster social-poster">
+                        <div class="event-card-icon"><i class="fas fa-users"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">SEP</span>
+                            <span class="ecd-day">25</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Mentor - Mentee Social</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 5:30 PM - 8:30 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Zach Tech Deck</p>
+                        </div>
+                        <p class="event-card-desc">Connect with your mentor or mentee over food and activities.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="social" data-date="2026-09-16">
+                    <div class="event-card-poster social-poster">
+                        <div class="event-card-icon"><i class="fas fa-flask"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">SEP</span>
+                            <span class="ecd-day">16</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Lab Olympics</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 9:00 AM - 4:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> JEB (All Classrooms)</p>
+                        </div>
+                        <p class="event-card-desc">Fun lab-themed team competitions across classrooms.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="professional" data-date="2026-09-12">
+                    <div class="event-card-poster professional-poster">
+                        <div class="event-card-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">SEP</span>
+                            <span class="ecd-day">12</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar professional-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label professional-label">Seminar</span>
+                        <h3 class="event-card-title">AIChE - ChEGSA Career Fair</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 9:00 AM - 4:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> MSC</p>
+                        </div>
+                        <p class="event-card-desc">Annual career fair in collaboration with AIChE.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+                END COMMENTED OUT -->
+
+                <!-- Fall Welcome Dinner — Sep 8, 2026 -->
+                <div class="event-card" data-category="social" data-date="2026-09-08">
+                    <div class="event-card-poster">
+                        <img src="assets/images/events/fall-welcome-dinner.jpg" alt="Fall Welcome Dinner" class="event-card-poster-img">
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">SEP</span>
+                            <span class="ecd-day">08</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Fall Welcome Dinner</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 6:00 PM - 8:00 PM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> JEB Lobby</p>
+                        </div>
+                        <p class="event-card-desc">Welcome dinner for the fall semester with food and community.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <!-- Alumni Talk - Dr. Chikaodinaka Eneh (Dow) — Aug 7, 2026 -->
+                <div class="event-card" data-category="professional" data-date="2026-08-07">
+                    <div class="event-card-poster">
+                        <img src="assets/images/events/alumni-talk-dow.jpg" alt="Alumni Talk - From Molecules to Market" class="event-card-poster-img">
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">AUG</span>
+                            <span class="ecd-day">07</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar professional-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label professional-label">Seminar</span>
+                        <h3 class="event-card-title">Alumni Talk: From Molecules to Market</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 11:00 AM</p>
+                            <p><i class="fas fa-map-marker-alt"></i> JEB 256</p>
+                        </div>
+                        <p class="event-card-desc">Dr. Chikaodinaka Eneh (Dow) on how industrial research creates consumer value.</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+                <!-- Watch Party — Jul 6, 2026 -->
+                <div class="event-card" data-category="social" data-date="2026-07-06">
+                    <div class="event-card-poster">
+                        <img src="assets/images/events/watch-party.jpg" alt="Portugal vs Spain Watch Party" class="event-card-poster-img">
+                        <div class="event-card-date-badge">
+                            <span class="ecd-month">JUL</span>
+                            <span class="ecd-day">06</span>
+                        </div>
+                    </div>
+                    <div class="event-card-category-bar social-bar"></div>
+                    <div class="event-card-body">
+                        <span class="event-card-cat-label social-label">Social</span>
+                        <h3 class="event-card-title">Portugal vs Spain Watch Party</h3>
+                        <div class="event-card-meta">
+                            <p><i class="fas fa-clock"></i> 2:00 PM Onwards</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Grad Lounge</p>
+                        </div>
+                        <p class="event-card-desc">Come & go — ice cream provided until supplies last!</p>
+                    </div>
+                    <div class="event-card-footer">
+                        <a href="#" class="btn btn-sm btn-primary event-card-btn">RSVP</a>
+                    </div>
+                </div>
+
+            </div><!-- /events-card-grid -->
+
+            <!-- No Results Message -->
+            <div class="events-no-results" id="eventsNoResults" style="display:none;">
+                <i class="fas fa-calendar-times"></i>
+                <p>No events match your current filters.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section id="calendar" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title center">ChEGSA Calendar</h2>
+            <div class="underline center"></div>
+            <div class="calendar-wrapper">
+                <div class="calendar-header-bar">
+                    <div class="calendar-links">
+                        <a href="https://calendar.tamu.edu/month/date/20260601" target="_blank" class="btn btn-sm btn-outline">
+                            <i class="fas fa-external-link-alt"></i> TAMU Calendar
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline" id="addGoogleCal">
+                            <i class="fab fa-google"></i> Add to Google
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline" id="addOutlookCal">
+                            <i class="fab fa-microsoft"></i> Add to Outlook
+                        </a>
+                    </div>
+                </div>
+                <div class="calendar-embed">
+                    <iframe src="https://calendar.google.com/calendar/embed?src=chegsa%40tamu.edu&ctz=America%2FChicago"
+                        style="border: 0; border-radius: 12px;"
+                        width="100%" height="500" frameborder="0" scrolling="no">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/logos/chegsa-logo-white.png" alt="ChEGSA" class="footer-logo">
+                    <p>Chemical Engineering Graduate Student Association at Texas A&M University</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/company/chegsa-tamu" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/chegsatamu" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="symposium.html">Symposium</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html#current-students">Current Students</a></li>
+                        <li><a href="resources.html#prospective">Prospective Students</a></li>
+                        <li><a href="blog.html#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i> chen-chegsa@tamu.edu</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> College Station, TX</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ChEGSA - Texas A&M University. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var cards = document.querySelectorAll('.event-card');
+        var noResults = document.getElementById('eventsNoResults');
+        var activeStatus = 'all';
+        var activeCat = 'all';
+
+        var today = new Date();
+        today.setHours(0, 0, 0, 0);
+
+        function isUpcoming(dateStr) {
+            var d = new Date(dateStr + 'T00:00:00');
+            return d >= today;
+        }
+
+        /* Update status counts */
+        function updateCounts() {
+            var all = 0, upcoming = 0, past = 0;
+            cards.forEach(function(card) {
+                all++;
+                if (isUpcoming(card.dataset.date)) upcoming++;
+                else past++;
+            });
+            var cAll = document.getElementById('countAll');
+            var cUp = document.getElementById('countUpcoming');
+            var cPast = document.getElementById('countPast');
+            if (cAll) cAll.textContent = all;
+            if (cUp) cUp.textContent = upcoming;
+            if (cPast) cPast.textContent = past;
+        }
+
+        /* Filter cards by status + category */
+        function filterCards() {
+            var visible = 0;
+            cards.forEach(function(card) {
+                var cardDate = card.dataset.date;
+                var cardCat = card.dataset.category;
+                var up = isUpcoming(cardDate);
+                var showStatus = (activeStatus === 'all') ||
+                                 (activeStatus === 'upcoming' && up) ||
+                                 (activeStatus === 'past' && !up);
+                var showCat = (activeCat === 'all') || (cardCat === activeCat);
+
+                if (showStatus && showCat) {
+                    card.style.display = '';
+                    visible++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+            if (noResults) noResults.style.display = visible === 0 ? 'flex' : 'none';
+        }
+
+        /* Event delegation on the filter bar — catches clicks on buttons and their child spans */
+        var filterBar = document.querySelector('.events-filter-bar');
+        if (filterBar) {
+            filterBar.addEventListener('click', function(e) {
+                /* Status buttons */
+                var statusBtn = e.target.closest('.ef-status-btn');
+                if (statusBtn) {
+                    e.preventDefault();
+                    document.querySelectorAll('.ef-status-btn').forEach(function(b) { b.classList.remove('active'); });
+                    statusBtn.classList.add('active');
+                    activeStatus = statusBtn.getAttribute('data-status');
+                    filterCards();
+                    return;
+                }
+                /* Category buttons */
+                var catBtn = e.target.closest('.ef-cat-btn');
+                if (catBtn) {
+                    e.preventDefault();
+                    document.querySelectorAll('.ef-cat-btn').forEach(function(b) { b.classList.remove('active'); });
+                    catBtn.classList.add('active');
+                    activeCat = catBtn.getAttribute('data-category');
+                    filterCards();
+                    return;
+                }
+            });
+        }
+
+        /* Mark past events + set dynamic button text */
+        cards.forEach(function(card) {
+            var up = isUpcoming(card.dataset.date);
+            var btn = card.querySelector('.event-card-btn');
+            if (!up) {
+                card.classList.add('event-past');
+                if (btn && btn.getAttribute('href') !== 'symposium.html') {
+                    btn.textContent = 'Photo Gallery';
+                    btn.href = '#';
+                    btn.classList.remove('btn-primary');
+                    btn.classList.add('btn-outline-light');
+                }
+            } else {
+                if (btn && btn.getAttribute('href') !== 'symposium.html') {
+                    btn.textContent = 'Register';
+                    btn.href = '#';
+                }
+            }
+        });
+
+        /* Prevent page jump on card action buttons */
+        document.querySelectorAll('.event-card-btn[href="#"]').forEach(function(link) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+            });
+        });
+
+        updateCounts();
+        filterCards();
+    });
+    </script>
+</body>
+</html>

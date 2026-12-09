@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ChEGSA - Texas A&M</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header (same as index) -->
+    <header id="main-header">
+    <nav class="menu-ribbon" id="main-nav">
+        <div class="container nav-wrapper">
+            <!-- Logo now inside the nav ribbon -->
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA Logo" class="main-logo">
+            </a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item"><a href="index.html">Home</a></li>
+                        <li class="nav-item active has-dropdown">
+                            <a href="about.html">About Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="#mission">Our Mission</a></li>
+                                <li><a href="#leadership">Leadership</a></li>
+                                <li><a href="#advisory">Advisory Committee</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="blog.html">Blog <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="blog.html#student-spotlights">Student Spotlights</a></li>
+                                <li><a href="blog.html#alumni-highlights">Alumni Highlights</a></li>
+                                <li><a href="blog.html#newsletter">Newsletter</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <li class="nav-item"><a href="events.html">Events</a></li>
+                            <!-- <ul class="dropdown">
+                                <li><a href="events.html#upcoming">Upcoming Events</a></li>
+                                <li><a href="events.html#calendar">Calendar</a></li>
+                                <li><a href="events.html#past">Past Events Archive</a></li>
+                            </ul> -->
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="symposium.html">Symposium <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="symposium.html#current">Upcoming Symposium</a></li>
+                                <li><a href="symposium.html#info">Event Info</a></li>
+                                <li><a href="symposium.html#past">Past Symposiums</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="resources.html">Resources <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown">
+                                <li><a href="resources.html#current-students">Current Students</a></li>
+                                <li><a href="resources.html#prospective">Prospective Students</a></li>
+                                <li><a href="resources.html#faculty">Faculty & Staff</a></li>
+                            </ul>
+                        </li>                        
+                        <li class="nav-item"><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('assets/images/about-banner.jpg');">
+        <div class="banner-overlay"></div>
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Learn about our mission, leadership, and community</p>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="section">
+        <div class="container">
+            <h2 class="section-title">Our History</h2>
+            <div class="underline"></div>
+            <blockquote class="history-quote">&ldquo;A society grows great when old men plant trees whose shade they know they will never sit in&rdquo;</blockquote>
+            <div class="history-text">
+                <p>Inspired by this famous Greek proverb, the Chemical Engineering Graduate Students' Association at Texas A&M was established September 2013 by senior graduate students in the department. These students wanted to establish an organization to serve the interest of the graduate students in the department including: fostering a sense of community between current and former students, aiding in the professional development of graduate students and increasing interaction with industry.</p>
+                <p>We recognize that the development of this association represents an enhancement in the graduate experience, not only for our current students, but for those yet to be welcomed into the Aggie family. In a short period of time, ChEGSA has been able to accomplish numerous milestones such as:</p>
+                <ul class="history-milestones">
+                    <li>University recognition</li>
+                    <li>Student body connectivity via social media</li>
+                    <li>Increasing interaction with industry through our Industrial Speaker Series, as well as social events for students in the department</li>
+                    <li>The annual Research Symposium, one of the ChEGSA's major initiatives</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Mission</h2>
+            <div class="underline"></div>
+            <div class="mission-text">
+                <p>The Chemical Engineering Graduate Student Association (ChEGSA) serves as the primary organization representing graduate students within the Artie McFerrin Department of Chemical Engineering at Texas A&M University.</p>
+                <p>Our mission is to:</p>
+                <ul class="mission-list">
+                    <li><i class="fas fa-check-circle"></i> Foster community among chemical engineering graduate students</li>
+                    <li><i class="fas fa-check-circle"></i> Promote professional development and career growth</li>
+                    <li><i class="fas fa-check-circle"></i> Organize social and networking events</li>
+                    <li><i class="fas fa-check-circle"></i> Serve as liaison between students and department administration</li>
+                    <li><i class="fas fa-check-circle"></i> Facilitate academic excellence through the annual research symposium</li>
+                </ul>
+                <div class="mission-buttons">
+                    <a href="assets/documents/ChEGSA Constituition.pdf" class="btn btn-primary"><i class="fas fa-file-alt"></i> Read ChEGSA's Constitution</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title center">Current Leadership (2026-2027)</h2>
+            <div class="underline center"></div>
+            <p class="section-subtitle">Meet the current team driving ChEGSA forward</p>
+
+            <div class="leadership-grid">
+                <!-- President -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/dharani-sathwik-ram.jpg" alt="Dharani Sathwik Ram" style="object-position: center 12%;">
+                    </div>
+                    <div class="leader-info">
+                        <h4>Dharani Sathwik Ram</h4>
+                        <span class="leader-role">President</span>
+                        <p class="leader-bio">Dharani is a Ph.D. student in Chemical Engineering at Texas A&amp;M University. His research focuses on microbiologically influenced corrosion, examining how microbial activity can affect material behavior in the environment. Outside the lab, he enjoys getting lost in TV series, movies, and anime, exploring design ideas, and doing occasional kitchen experiments with food.</p>
+                        <div class="leader-links">
+                            <a href="mailto:sathwik27@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/pdsr273" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vice-President Internal Affairs -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/nathan-pham.jpg" alt="Nathan Pham">
+                    </div>
+                    <div class="leader-info">
+                        <h4>Nathan Pham</h4>
+                        <span class="leader-role">Vice-President Internal Affairs</span>
+                        <p class="leader-bio">Nathan is pursuing an M.S. in Chemical Engineering at Texas A&amp;M University. He found a love for the mechanisms of living/non-living systems from his B.S. in Biochemistry at the University of Dallas, and he is currently studying the biophysical properties of Vibrio Cholerae. When the sun is not committed to vaporizing the human race, he enjoys parks and nature preserves. Otherwise, he is either baking, working on calisthenics, or losing his mind.</p>
+                        <div class="leader-links">
+                            <a href="mailto:nbananepham@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/nathan-pham-23bb9931b?trk=contact-info" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vice-President External Affairs -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/adit-upadhyay.jpg" alt="Adit Upadhyay" style="object-position: center 60%;">>
+                    </div>
+                    <div class="leader-info">
+                        <h4>Adit Upadhyay</h4>
+                        <span class="leader-role">Vice-President External Affairs</span>
+                        <p class="leader-bio">Adit is an M.S. student in Chemical Engineering at Texas A&amp;M University, where he joined in Fall 2024. He conducts research on polyelectrolyte multilayer thin films. Outside of academics, he enjoys traveling, hiking, and playing golf.</p>
+                        <div class="leader-links">
+                            <a href="mailto:adit.uch24@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="#LINKEDIN-ADIT" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finance Chair -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/manendri-uduwela.jpg" alt="Manendri Uduwela" style="object-position: center 30%;">>
+                    </div>
+                    <div class="leader-info">
+                        <h4>Manendri Uduwela</h4>
+                        <span class="leader-role">Finance Chair</span>
+                        <p class="leader-bio">Manendri earned a B.Sc. in Chemical and Process Engineering from the University of Moratuwa, Sri Lanka in 2023. She joined Texas A&amp;M University in Fall 2025 as a Ph.D. student in Chemical Engineering. Her research focuses on the intersection of AI and safety. She currently supports initiatives that enhance the graduate student experience within the department. Outside of academics, she enjoys traveling and spending time with dogs.</p>
+                        <div class="leader-links">
+                            <a href="mailto:manendriu@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/manendri-uduwela" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events Chair -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/insuvai-kumar.jpg" alt="Insuvai Kumar">
+                    </div>
+                    <div class="leader-info">
+                        <h4>Insuvai Kumar</h4>
+                        <span class="leader-role">Events Chair</span>
+                        <p class="leader-bio">Insuvai earned her B.Tech. in Chemical Engineering in 2024 and joined Texas A&amp;M University in Fall 2024 to pursue a Ph.D. in Chemical Engineering. Her research focuses on understanding how gut microbes metabolize xenobiotics and identifying the enzymes responsible for these transformations. She serves as the ChEGSA Event Coordinator for the 2026–2027 academic year. Outside of research, she enjoys exploring new art forms, picking up new skills, and seeking out adventures.</p>
+                        <div class="leader-links">
+                            <a href="mailto:insuvaikumar@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/insuvai-kumar-00b2351b9?utm_source=share_via&utm_content=profile&utm_medium=member_androidhttps" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional Events Coordinator -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/amirtheswari-ganapathi.jpg" alt="Amirtheswari Ganapathi">
+                    </div>
+                    <div class="leader-info">
+                        <h4>Amirtheswari Ganapathi</h4>
+                        <span class="leader-role">Professional Events Coordinator</span>
+                        <p class="leader-bio">Amirtheswari is a Ph.D. student in the Chemical Engineering Department at Texas A&amp;M University. She began doctoral studies in Fall 2024 after completing a B.Tech in Chemical Engineering at Anna University. Her work as ChEGSA's professional events coordinator supports graduate professional development, and her research explores bacterial chemotactic mechanisms toward carbon dioxide and bicarbonate ions. Outside the lab, she enjoys reading, cooking, and amateur painting.</p>
+                        <div class="leader-links">
+                            <a href="mailto:amirtheswarig02@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="#LINKEDIN-AMIRTHESWARI" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Publicity Chair -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/abdullah-elsheikh.jpg" alt="Abdullah Elsheikh" style="object-position: center 5%;">>
+                    </div>
+                    <div class="leader-info">
+                        <h4>Abdullah Elsheikh</h4>
+                        <span class="leader-role">Publicity Chair</span>
+                        <p class="leader-bio">Abdullah is a second-year Ph.D. student in the Artie McFerrin Department of Chemical Engineering at Texas A&amp;M University, where he joined in Spring 2025. He earned both his bachelor's and master's degrees in petrochemical engineering in Egypt before pursuing his doctoral studies at TAMU. As a Publicity Chair in ChEGSA, Abdullah enjoys supporting the graduate student community while conducting research on AI-based, topology-aware risk assessment methods for management of change (MOC) in chemical and energy process systems. Outside of research, he values maintaining a healthy work–life balance through soccer, CrossFit, Pilates, teaching, and writing.</p>
+                        <div class="leader-links">
+                            <a href="mailto:abdullah_elsheikh@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/abdullah-nabil-elsheikh-833b45167/" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design Chair -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/dev-choudhary.jpg" alt="Dev Choudhary">
+                    </div>
+                    <div class="leader-info">
+                        <h4>Dev Choudhary</h4>
+                        <span class="leader-role">Design Chair</span>
+                        <p class="leader-bio">After earning his B.E. from BITS Pilani and working in industry at Reliance, Dev joined Texas A&amp;M University in 2025 to pursue his M.S. in Chemical Engineering. He conducts research in Professor Akbulut's group, developing advanced glass-ceramic substrates for AI systems and emerging electronics. Dev blends his technical work with his creative side as the Design Chair for ChEGSA. When he isn't in the lab, he is an avid sketch artist and pickleball player.</p>
+                        <div class="leader-links">
+                            <a href="mailto:dev.choudhary@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/chdhrydev" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Chair -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/eswaraditya-reddy-lingala.jpg" alt="Eswaraditya Reddy Lingala">
+                    </div>
+                    <div class="leader-info">
+                        <h4>Eswaraditya Reddy Lingala</h4>
+                        <span class="leader-role">Media Chair</span>
+                        <p class="leader-bio">A chemical engineering graduate from Hyderabad, India, Eswaraditya joined Texas A&amp;M in Fall 2025. He is acting as the current Media Chair for ChEGSA (AY 2026–27). His research focuses on Layer by Layer Deposition of MXene/polyelectrolytes to produce tunable chiral properties that have high temperature stability and oxidation resistivity. Outside of academics, he is an artist at heart and a tech geek.</p>
+                        <div class="leader-links">
+                            <a href="mailto:eswaraditya.lingala@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="#LINKEDIN-ESWARADITYA" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Master -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/nikhil-panchal.jpg" alt="Nikhil Panchal" style="object-position: center 10%;">>
+                    </div>
+                    <div class="leader-info">
+                        <h4>Nikhil Panchal</h4>
+                        <span class="leader-role">Web Master</span>
+                        <p class="leader-bio">Nikhil received his Bachelors in Chemical Engineering from University of Mumbai, India, followed by 3.5 years of industry experience in Process Engineering. He joined Texas A&amp;M University in Fall 2025 as an MS student in Chemical Engineering and served as a First Year Representative in ChEGSA'25. His research interests lie at the intersection of Process Systems Engineering and Process Safety, with a focus on developing more efficient and safer processes. Outside academics, he enjoys badminton, cycling, and trekking.</p>
+                        <div class="leader-links">
+                            <a href="mailto:nikhilpanchal.np@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="https://www.linkedin.com/in/nikhil-panchal-np" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photography Lead -->
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/leaders/2026-2027/satya-lakshmi-poojitha-gandla.jpg" alt="Satya Lakshmi Poojitha Gandla">
+                    </div>
+                    <div class="leader-info">
+                        <h4>Satya Lakshmi Poojitha Gandla</h4>
+                        <span class="leader-role">Photography Lead</span>
+                        <p class="leader-bio">Satya Lakshmi Poojitha Gandla joined Texas A&amp;M University in Fall 2025 and is currently pursuing her M.S. in Chemical Engineering. Originally from India, she earned her bachelor's degree in Chemical Engineering and is now researching ways to create inherently safer designs for the industries. As ChEGSA's Photography Lead, she loves being behind the camera, capturing everything from big celebrations to candid moments that make the community special. When she's not in the lab or classroom, you can find her capturing moments, trying new foods, planning adventures with friends, or creating perfect visual stories that bring people together.</p>
+                        <div class="leader-links">
+                            <a href="mailto:pooj1tha@tamu.edu" target="_blank" class="leader-link"><i class="fas fa-envelope"></i> Email</a>
+                            <a href="#LINKEDIN-SATYA" target="_blank" class="leader-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Leadership Section -->
+    <section id="past-leadership" class="section">
+        <div class="container">
+            <h2 class="section-title center">Past Leadership</h2>
+            <div class="underline center"></div>
+            <p class="section-subtitle">Honoring the teams that shaped ChEGSA</p>
+
+            <div class="past-leadership-tiles">
+                <div class="past-tile" data-year="2025-2026">
+                    <div class="past-tile-content">
+                        <i class="fas fa-users"></i>
+                        <h3>2025–2026</h3>
+                        <p>View Team <i class="fas fa-chevron-down"></i></p>
+                    </div>
+                </div>
+                <div class="past-tile" data-year="2024-2025">
+                    <div class="past-tile-content">
+                        <i class="fas fa-users"></i>
+                        <h3>2024–2025</h3>
+                        <p>View Team <i class="fas fa-chevron-down"></i></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2025-2026 Accordion Panel -->
+            <div class="past-panel" id="panel-2025-2026">
+                <h3 class="subsection-title">2025–2026 Leadership</h3>
+                <div class="leadership-grid">
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/pravin-subrahmaniyan.jpg" alt="Pravin Subrahmaniyan" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Pravin Subrahmaniyan</h4>
+                            <span class="leader-role">President</span>
+                            <p class="leader-bio">Pravin had interest in fluids and has been trying to make sense of complex systems in the lab. Good questions and unfinished thoughts have kept his research deadlines going. When he is not knee-deep in the chaos of research, he is probably at home being ignored by his two cats, who clearly have no respect for deadlines. He runs on ideas, coffee, and the occasional existential spiral (in order)!</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/aamrapali-pimple.jpg" alt="Aamrapali Pimple" style="object-position: center 20%"></div>
+                        <div class="leader-info">
+                            <h4>Aamrapali Pimple</h4>
+                            <span class="leader-role">Vice-President External Affairs</span>
+                            <p class="leader-bio">Aamrapali obtained her Bachelor's degree in Chemical Engineering from the Institute of Chemical Technology, India, in May 2024. She is currently a second-year M.S. student at Texas A&amp;M University, working in Dr. Akbulut's research group. Her research focuses on developing glass-ceramic substrates for printed circuit board (PCB) applications. She enjoys painting, exploring new cuisines, and watching movies.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/tasya-nasoetion.jpg" alt="Tasya Nasoetion" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Tasya Nasoetion</h4>
+                            <span class="leader-role">Vice-President Internal Affairs</span>
+                            <p class="leader-bio">Tasya is a second year PhD Student co-advised by Dr. Khan and Dr. Pistikopoulos who is currently working on developing intelligence-based battery safety management system.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/sayyam-deshpande.jpg" alt="Sayyam Deshpande"></div>
+                        <div class="leader-info">
+                            <h4>Sayyam Deshpande</h4>
+                            <span class="leader-role">Executive Officer</span>
+                            <p class="leader-bio">Sayyam Deshpande is a 3rd year PhD student working under Dr. Jodie Lutkenhaus. He works on structural batteries for low temperature applications and redox active polymers for energy storage. His hobbies include diet coke, cooking, latin dancing, mike and ikes, star wars, volleyball, beaches and game of thrones.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/dharani-sathwik.jpg" alt="Dharani Sathwik" style="object-position: center 5%"></div>
+                        <div class="leader-info">
+                            <h4>Dharani Sathwik</h4>
+                            <span class="leader-role">Finance Officer</span>
+                            <p class="leader-bio">Dharani is a second-year M.S. at Texas A&amp;M University. He has a Bachelor's degree in Chemical Engineering from Birla Institute of Technology, India. He is working on PFAS Remediation from Water by Nano-Functionalizing Soils under the guidance of Dr. Vaddiraju. He enjoys binge-watching everything from movies to sports like cricket, soccer, football, even Formula 1.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/mg-toufik-ahmed.jpg" alt="M G Toufik Ahmed" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>M G Toufik Ahmed</h4>
+                            <span class="leader-role">WebMaster</span>
+                            <p class="leader-bio">Toufik is a second-year PhD student. He likes to read books, watch movies and play cricket.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/soumik-sen.jpg" alt="Soumik Sen" style="object-position: center 15%"></div>
+                        <div class="leader-info">
+                            <h4>Soumik Sen</h4>
+                            <span class="leader-role">Events Chair</span>
+                            <p class="leader-bio">Soumik completed his undergraduate degree in Chemical Engineering from Institute of Chemical Technology Mumbai before joining Texas A&amp;M University. He worked in a lab at IIT Madras during his undergraduate studies, and his research focuses on developing Monte Carlo simulations for bacterial adhesion, and developing engineered nano-pesticides. Outside of work he loves to watch films, cook, and play table tennis.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/krishna-shankar.jpg" alt="Krishna Shankar" style="object-position: center 35%"></div>
+                        <div class="leader-info">
+                            <h4>Krishna Shankar</h4>
+                            <span class="leader-role">Professional Events Co-Ordinator</span>
+                            <p class="leader-bio">Krishna completed his B.E. in chemical engineering from BITS Pilani Hyderabad Campus, India, in 2024. He joined TAMU as an MS student in the Fall of 2024. He is currently pursuing his Master's thesis under Dr. Sreeram Vaddiraju, working on strategies to enhance water disinfection via photocatalysis. He also learns Carnatic music and is a keen follower of motorsports and aviation news.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/abdullah-elsheikh.jpg" alt="Abdullah Elsheikh" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Abdullah Elsheikh</h4>
+                            <span class="leader-role">Publicity Chair</span>
+                            <p class="leader-bio">Abdullah received his B.S. and M.S. degrees in petroleum and mining engineering from Suez University, Egypt. He joined Dr. Faisal Khan's research group in the Spring of 2025 as a PhD student. His research interests lie at the intersection of process safety, system reliability, and AI-driven fault diagnosis. Outside of research, Abdullah enjoys soccer, running, and cycling.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/duyen-dinh.jpg" alt="Duyen Dinh"></div>
+                        <div class="leader-info">
+                            <h4>Duyen Dinh</h4>
+                            <span class="leader-role">Media Chair</span>
+                            <p class="leader-bio">Duyen is a second-year Chemical Engineering Master's student at Texas A&amp;M. Before grad school, she worked at Foundation Medicine and Mass General Brigham to gain valuable lab experience. Outside of academics, she enjoys dance classes, practicing cello, and learning Japanese. She is passionate about combining her technical knowledge with creative thinking to address healthcare accessibility and equity through her research.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/murtaza-khan.jpg" alt="Murtaza Khan" style="object-position: center 20%"></div>
+                        <div class="leader-info">
+                            <h4>Murtaza Khan</h4>
+                            <span class="leader-role">Design Chair</span>
+                            <p class="leader-bio">Murtaza received his B.Sc. degree in chemical engineering from American University of Sharjah in January 2016. After a brief stint working in Dubai, Murtaza completed his M.Sc. from Texas A&amp;M University at Qatar working under Dr. Nimir Elbashir focusing on reactor design for dry reforming of methane. Murtaza is jointly working for both Dr. Patrick Linke and Dr. Ma'moun Al-Rawashdeh's research groups since September 2022. His research focuses on combining principles of optimization with simulation to generate ideal reactor designs. Murtaza is an avid fan of films, and loves to cook and wishes to travel the world one day.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/deepshika-dutta.jpg" alt="Deepshika Dutta" style="object-position: center 40%"></div>
+                        <div class="leader-info">
+                            <h4>Deepshika Dutta</h4>
+                            <span class="leader-role">Design Executive – Events</span>
+                            <p class="leader-bio">Deepshika is a second year PhD student. Her research focuses on Optimization in Energy systems. She is a BITS Pilani, India alumnus who worked for two years in an Indian MNC before joining Texas A&amp;M. She loves to read, write, sketch, play guitar, learn new languages, and explore photography in her free time. Also she is the most talkative person you will ever meet in your life!</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/smriti-kulkarni.jpg" alt="Smriti Kulkarni"></div>
+                        <div class="leader-info">
+                            <h4>Smriti Kulkarni</h4>
+                            <span class="leader-role">Social Events Co-ordinator</span>
+                            <p class="leader-bio">Smriti is a second-year MS student in Chemical Engineering, currently conducting research under Dr. Hasan on Energy Systems for Space Exploration. Her work involves exploring optimization strategies for solar and nuclear energy to improve the efficiency and sustainability of long-duration missions. Beyond her academic interests, Smriti enjoys various creative pursuits, like photography, video editing, painting, and baking.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/adit-upadhyay.jpg" alt="Adit Upadhyay"></div>
+                        <div class="leader-info">
+                            <h4>Adit Upadhyay</h4>
+                            <span class="leader-role">Sports Co-ordinator</span>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/bhagyesh-nandgawle.jpg" alt="Bhagyesh Nandgawle"></div>
+                        <div class="leader-info">
+                            <h4>Bhagyesh Nandgawle</h4>
+                            <span class="leader-role">Design Executive – Editorial</span>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/maryam-ghotbi.jpg" alt="Maryam Ghotbi"></div>
+                        <div class="leader-info">
+                            <h4>Maryam Ghotbi</h4>
+                            <span class="leader-role">Member</span>
+                            <p class="leader-bio">Maryam Ghotbi is a computational chemistry student who spends her days convincing electrons to behave and her nights wondering why they never do. Her research dives into the electronics of neuromorphic materials all due to an unstoppable curiosity and a desire to make science actually useful. When she's not in the lab, you'll find her playing guitar, listening to music, and writing while occasionally pretending she's not thinking about research.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/nathan-pham.jpg" alt="Nathan Pham"></div>
+                        <div class="leader-info">
+                            <h4>Nathan Pham</h4>
+                            <span class="leader-role">Design Associate</span>
+                            <p class="leader-bio">Most people 'go' to graduate school, but Nathan 'ended' up here. Nathan is pursuing an M.S. in Chemical Engineering at Texas A&amp;M University. He found a love for the mechanisms of living/non-living systems from his B.S. in Biochemistry at the University of Dallas. When the sun is not committed to vaporizing the human race, he enjoys parks and nature preserves. Otherwise, he is either baking, working on calisthenics, or losing his mind.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/dev-choudhary.jpg" alt="Dev Choudhary"></div>
+                        <div class="leader-info">
+                            <h4>Dev Choudhary</h4>
+                            <span class="leader-role">Design Executive</span>
+                            <p class="leader-bio">Dev graduated from the Birla Institute of Technology and Science, Pilani, with a B.E. in Chemical Engineering in 2023. After a brief stop at CSIR-IIP and two years at Reliance Industries Limited, he returned to school and joined Professor Akbulut's group as an M.S. student in 2025. His research focuses on next-generation glass-ceramic composite substrates for emerging electronics and AI systems.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/nikhil-panchal.jpg" alt="Nikhil Panchal" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Nikhil Panchal</h4>
+                            <span class="leader-role">First Year Representative</span>
+                            <p class="leader-bio">Nikhil received his Bachelors in Chemical Engineering from University of Mumbai, India, followed by four years of industry experience in Process Engineering. He joined Texas A&amp;M University in Fall 2025 as a master's student in Chemical Engineering and is serving as a First Year Representative for ChEGSA. His research interests lie at the intersection of Process Systems Engineering and Process Safety, with a focus on developing more efficient and safer processes through advanced modeling and simulation. Outside academics, he enjoys badminton, cycling, and trekking.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/muskan-bharadia.jpg" alt="Muskan Bharadia" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Muskan Bharadia</h4>
+                            <span class="leader-role">Photography Lead</span>
+                            <p class="leader-bio">MS student in Chemical Engineering at Texas A&amp;M University, aspiring to grow as a Process Engineer. Originally from India, she blends strong technical skills with curiosity and determination to solve real-world challenges. As the Photography Lead of ChEGSA, Muskan combines creativity with leadership, bringing passion and positivity to both her academic and extracurricular journey.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2025-2026/divyang-patel.jpg" alt="Divyang Patel" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Divyang Patel</h4>
+                            <span class="leader-role">Publicity Associate</span>
+                            <p class="leader-bio">Divyang Patel is a graduate student in the Department of Chemical Engineering at Texas A&amp;M University and a Publicity Associate for ChEGSA. He earned his undergraduate degree in chemical engineering from Gujarat Technological University and gained valuable industrial experience in phosgene operations and process optimization. He is currently conducting research in process safety, with a focus on polymer flame retardancy, under the supervision of Dr. Qingsheng Wang. He enjoys singing and Volleyball.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2024-2025 Accordion Panel -->
+            <div class="past-panel" id="panel-2024-2025">
+                <h3 class="subsection-title">2024–2025 Leadership</h3>
+                <div class="leadership-grid">
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/jenna-vito.jpg" alt="Jenna Vito" style="object-position: center 20%"></div>
+                        <div class="leader-info">
+                            <h4>Jenna Vito</h4>
+                            <span class="leader-role">President</span>
+                            <p class="leader-bio">Jenna received a B.S. degree in chemical engineering from West Virginia University (WVU) in May 2022 and joined Dr. Manish Shetty's research group in the Fall of 2022 as a PhD student. Her research focuses on the use of zeolite-confined catalysts for selective hydrocarbon transformations. She enjoys hiking, cooking &amp; reading.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/sayyam-deshpande.jpg" alt="Sayyam Deshpande" style="object-position: center 30%"></div>
+                        <div class="leader-info">
+                            <h4>Sayyam Deshpande</h4>
+                            <span class="leader-role">Vice-President External Affairs</span>
+                            <p class="leader-bio">Sayyam is a PhD student working under Dr. Micah Green. He works on utilizing carbon nanoparticles for energy storage applications such as batteries and supercapacitors. He is enthusiastic and passionate about his research and coursework and is from Mumbai, India. He loves to socialize, play soccer, is an excellent cook, artist, cosplayer, and loves watching anime and TV series.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/khirabdhi-mohanty.jpg" alt="Khirabdhi Mohanty" style="object-position: center 40%"></div>
+                        <div class="leader-info">
+                            <h4>Khirabdhi Mohanty</h4>
+                            <span class="leader-role">Vice-President Internal Affairs</span>
+                            <p class="leader-bio">Khirabdhi is a third-year Ph.D. student in Dr. Lutkenhaus's research group. She is learning and working on battery engineering to design metal-free polymer based batteries, contributing to sustainability. Her research contributes to metal-free, no-fire-hazard, in-house built batteries that can also be biodegradable. Apart from her research, she plays basketball and enjoys singing and painting.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/ethan-harkin.jpg" alt="Ethan Harkin" style="object-position: center 15%"></div>
+                        <div class="leader-info">
+                            <h4>Ethan Harkin</h4>
+                            <span class="leader-role">Social Media Chair</span>
+                            <p class="leader-bio">Ethan is a fourth-year Ph.D. student under Dr. Micah Green. His research focuses on thermoset nanocomposites and their methods of heating/curing.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/dharani-sathwik.jpg" alt="Dharani Sathwik" style="object-position: center 5%"></div>
+                        <div class="leader-info">
+                            <h4>Dharani Sathwik</h4>
+                            <span class="leader-role">Finance Officer</span>
+                            <p class="leader-bio">Dharani is a second-year M.S. at Texas A&amp;M University. He has a Bachelor's degree in Chemical Engineering from Birla Institute of Technology, India. He is working on PFAS Remediation from Water by Nano-Functionalizing Soils under the guidance of Dr. Vaddiraju. He enjoys binge-watching everything from movies to sports like cricket, soccer, football, even Formula 1.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/utakarsh-mahajan.jpg" alt="Utakarsh Mahajan"></div>
+                        <div class="leader-info">
+                            <h4>Utakarsh Mahajan</h4>
+                            <span class="leader-role">Website Manager</span>
+                            <p class="leader-bio">Utakarsh is pursuing a Master of Science in Chemical Engineering. He is currently interning at Schlumberger, focusing on process design for carbon capture. Previously, he interned at Stantec with the Industrial Water group, contributing to business development, wastewater treatment projects, and client management for water infrastructure. In his free time, Utakarsh enjoys playing and watching Cricket, and he is a member of the Texas A&amp;M Cricket Team.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/pravin-subrahmaniyan.jpg" alt="Pravin Subrahmaniyan" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Pravin Subrahmaniyan</h4>
+                            <span class="leader-role">Events Chair</span>
+                            <p class="leader-bio">Pravin is a second-year Ph.D. at Texas A&amp;M University. His research interest is in Nanomaterials and composites. He is from the southern tip of India. A proactive and energetic person, Pravin loves to work in teams. He has an inclined interest in badminton, cooking and watching movies (preferably in the theatre!). Pravin also loves to design.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/bhupesh-yanda.jpg" alt="Bhupesh Yanda" style="object-position: center 30%"></div>
+                        <div class="leader-info">
+                            <h4>Bhupesh Yanda</h4>
+                            <span class="leader-role">Professional Events Co-Ordinator</span>
+                            <p class="leader-bio">Bhupesh is pursuing a PhD in Chemical Engineering at Texas A&amp;M. His research focuses on the synthesis and application of nanomaterials for water remediation, aiming to develop advanced solutions for water treatment challenges.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/aamrapali-pimple.jpg" alt="Aamrapali Pimple" style="object-position: center 40%"></div>
+                        <div class="leader-info">
+                            <h4>Aamrapali Pimple</h4>
+                            <span class="leader-role">First Year Representative</span>
+                            <p class="leader-bio">Aamrapali holds a Bachelor's in Chemical Engineering from the Institute of Chemical Technology, India. Her undergraduate research focused on reviewing carbon-based materials for water desalination and developing a graphene-based composite for solar steam desalination. She also completed a summer internship at Zoetis, working on solvent recovery. In her MS in Chemical Engineering program, Aamrapali aims to explore nanotechnology and semiconductors.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/krishna-shankar.jpg" alt="Krishna Shankar" style="object-position: center 35%"></div>
+                        <div class="leader-info">
+                            <h4>Krishna Shankar</h4>
+                            <span class="leader-role">Executive Officer</span>
+                            <p class="leader-bio">Krishna completed his undergraduate degree from BITS Pilani Hyderabad Campus, India in 2024. The projects he has worked on have involved applying materials science to energy, sustainability and environmental applications within chemical engineering.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/smriti-kulkarni.jpg" alt="Smriti Kulkarni"></div>
+                        <div class="leader-info">
+                            <h4>Smriti Kulkarni</h4>
+                            <span class="leader-role">Executive Officer – Media</span>
+                            <p class="leader-bio">Smriti is a versatile individual with experience in media, events, and volunteering. During her time at SDM College of Engineering and Technology, she successfully managed her department's social media presence. Smriti has a strong interest in sustainability and has worked on projects like bio-ethanol and nanofertilizers. She is eager to contribute to the fields of optimization, process integration, and modeling with the goal of making a positive impact.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/soumik-sen.jpg" alt="Soumik Sen"></div>
+                        <div class="leader-info">
+                            <h4>Soumik Sen</h4>
+                            <span class="leader-role">First Year Representative</span>
+                            <p class="leader-bio">Soumik completed his undergraduate degree in Chemical Engineering from ICT Mumbai before joining Texas A&amp;M University. He worked in a lab at IIT Madras during his undergraduate studies, and his research interests include nanomaterial synthesis and dispersion techniques, battery modeling, and optimization techniques to manufacture better energy storage devices.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/priyanka-prakash.jpg" alt="Priyanka Prakash" style="object-position: center 15%"></div>
+                        <div class="leader-info">
+                            <h4>Priyanka Prakash</h4>
+                            <span class="leader-role">Event Co-Ordinator – Social</span>
+                            <p class="leader-bio">Priyanka holds a Bachelor's degree in Chemical Engineering and worked as a SAP EWM functional consultant for the BMW project at Accenture in India. She is interested in projects related to catalysts and safety in her MS in Chemical Engineering program.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/tasya-nasoetion.jpg" alt="Tasya Nasoetion" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Tasya Nasoetion</h4>
+                            <span class="leader-role">Executive Officer – External Affairs</span>
+                            <p class="leader-bio">Tasya has experience in electrochemistry research and is currently interested in using artificial intelligence to optimize chemical processes and safety.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/ella-ernold.jpg" alt="Ella Ernold"></div>
+                        <div class="leader-info">
+                            <h4>Ella Ernold</h4>
+                            <span class="leader-role">Event Management Officer</span>
+                            <p class="leader-bio">Ella is a first-year Master's student at Texas A&amp;M University with a growing passion for biotechnical and biomolecular engineering. She is from Midlothian, Texas. Ella brings an energetic and engaging spirit in both her academic and personal life. She is an active member of the Society of Women Engineers at Texas A&amp;M. Outside of her academic life, she enjoys reading, hiking, baking, and traveling to new places.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/duyen-dinh.jpg" alt="Duyen Dinh" style="object-position: center 10%"></div>
+                        <div class="leader-info">
+                            <h4>Duyen Dinh</h4>
+                            <span class="leader-role">Event Management Officer</span>
+                            <p class="leader-bio">Duyen is a first-year Chemical Engineering Master's student at Texas A&amp;M. Before grad school, she worked at Foundation Medicine and Mass General Brigham to gain valuable lab experience. Outside of academics, she enjoys dance classes, practicing cello, and learning Japanese – creative outlets that balance grad school and keep her energized. She is passionate about combining her technical knowledge with creative thinking to address healthcare accessibility and equity through her research.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <div class="leader-img"><img src="assets/images/leaders/2024-2025/adit-upadhyay.jpg" alt="Adit Upadhyay"></div>
+                        <div class="leader-info">
+                            <h4>Adit Upadhyay</h4>
+                            <span class="leader-role">Event Management Officer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advisory Committee Section -->
+    <section id="advisory" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title center">Advisory Committee</h2>
+            <div class="underline center"></div>
+            <p class="section-subtitle">Faculty and staff advisors guiding ChEGSA</p>
+
+            <div class="leadership-grid advisory-grid">
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/advisors/greg-reeves.jpg" alt="Dr. Greg Reeves" style="object-position: center 10%;">>
+                    </div>
+                    <div class="leader-info">
+                        <h4>Dr. Greg Reeves</h4>
+                        <span class="leader-role">Primary Advisor</span>
+                        <p class="leader-bio">Dr. Reeves is an Associate Professor in the Department of Chemical Engineering. His research focuses on identifying how cells in a multicellular organism interpret signals and make decisions, and how the decision-making process adheres to known engineering principles. As ChEGSA faculty advisor, he assists the organization with the development of goals and objectives as well as event planning and facilitation.</p>
+                        <div class="leader-links">
+                            <a href="https://engineering.tamu.edu/chemical/profiles/reeves-gregory.html" target="_blank" class="leader-link"><i class="fas fa-external-link-alt"></i> TAMU Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="leader-card">
+                    <div class="leader-img">
+                        <img src="assets/images/advisors/ashley-henley.jpg" alt="Ashley Henley" style="object-position: center 5%;">>
+                    </div>
+                    <div class="leader-info">
+                        <h4>Ashley Henley</h4>
+                        <span class="leader-role">Secondary Advisor</span>
+                        <p class="leader-bio">Ashley is the Graduate Program Specialist in the Department of Chemical Engineering. As ChEGSA staff advisor, she assists the organization with the development of goals and objectives as well as event planning and facilitation.</p>
+                        <div class="leader-links">
+                            <a href="https://engineering.tamu.edu/chemical/profiles/henley-ashley.html" target="_blank" class="leader-link"><i class="fas fa-external-link-alt"></i> TAMU Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index) -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA" class="footer-logo">
+                    <p>Chemical Engineering Graduate Student Association at Texas A&M University</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/school/chegsatamu/home/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/chegsatamu" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="symposium.html">Symposium</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html#current-students">Current Students</a></li>
+                        <li><a href="resources.html#prospective">Prospective Students</a></li>
+                        <li><a href="blog.html#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i> chen-chegsa@tamu.edu</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> College Station, TX</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ChEGSA - Texas A&M University. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+    <script>
+        // Past Leadership Tile Accordion
+        document.querySelectorAll('.past-tile').forEach(tile => {
+            tile.addEventListener('click', () => {
+                const year = tile.getAttribute('data-year');
+                const panel = document.getElementById('panel-' + year);
+                const isOpen = tile.classList.contains('active');
+
+                // Close all panels and tiles
+                document.querySelectorAll('.past-tile').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.past-panel').forEach(p => p.classList.remove('open'));
+
+                // Toggle the clicked one (if it wasn't already open)
+                if (!isOpen) {
+                    tile.classList.add('active');
+                    panel.classList.add('open');
+                    // Smooth scroll to panel
+                    setTimeout(() => {
+                        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 100);
+                }
+            });
+        });
+    </script>
+</body>
+</html>s

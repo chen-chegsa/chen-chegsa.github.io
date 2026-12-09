@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symposium | ChEGSA - Texas A&M</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="main-header">
+    <nav class="menu-ribbon" id="main-nav">
+        <div class="container nav-wrapper">
+            <!-- Logo now inside the nav ribbon -->
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA Logo" class="main-logo">
+            </a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item"><a href="index.html">Home</a></li>
+                        <li class="nav-item has-dropdown"><a href="about.html">About Us <i class="fas fa-chevron-down"></i></a><ul class="dropdown"><li><a href="about.html#mission">Our Mission</a></li><li><a href="about.html#leadership">Leadership</a></li><li><a href="about.html#advisory">Advisory Committee</a></li></ul></li>
+                        <li class="nav-item has-dropdown"><a href="blog.html">Blog <i class="fas fa-chevron-down"></i></a><ul class="dropdown"><li><a href="blog.html#student-spotlights">Student Spotlights</a></li><li><a href="blog.html#alumni-highlights">Alumni Highlights</a></li><li><a href="blog.html#newsletter">Newsletter</a></li></ul></li>
+                        <li class="nav-item"><a href="events.html">Events</a></li>
+                            <!-- <ul class="dropdown">
+                                <li><a href="events.html#upcoming">Upcoming Events</a></li>
+                                <li><a href="events.html#calendar">Calendar</a></li>
+                                <li><a href="events.html#past">Past Events Archive</a></li>
+                            </ul> --><li class="nav-item active has-dropdown"><a href="symposium.html">Symposium <i class="fas fa-chevron-down"></i></a><ul class="dropdown"><li><a href="#current">Upcoming Symposium</a></li><li><a href="#info">Event Info</a></li><li><a href="#past">Past Symposiums</a></li></ul></li>
+                        <li class="nav-item has-dropdown"><a href="resources.html">Resources <i class="fas fa-chevron-down"></i></a><ul class="dropdown"><li><a href="resources.html#current-students">Current Students</a></li><li><a href="resources.html#prospective">Prospective Students</a></li><li><a href="resources.html#faculty">Faculty & Staff</a></li></ul></li>
+                        <li class="nav-item"><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('assets/images/symposium-banner.jpg');">
+        <div class="banner-overlay"></div>
+        <div class="container">
+            <h1>Research Symposium</h1>
+            <p>Showcasing graduate research excellence in Chemical Engineering</p>
+        </div>
+    </section>
+
+    <!-- Upcoming Symposium -->
+    <section id="current" class="section">
+        <div class="container">
+            <h2 class="section-title center">ChEGSA Research Symposium 2027</h2>
+            <div class="underline center"></div>
+
+            <div class="symposium-hero">
+                <div class="symposium-info-grid">
+                    <div class="symposium-details">
+                        <div class="symposium-date-large">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <span class="symp-label">Date</span>
+                                <span class="symp-value">May 14, 2027</span>
+                            </div>
+                        </div>
+                        <div class="symposium-date-large">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="symp-label">Location</span>
+                                <span class="symp-value">ZACH Building, Texas A&M</span>
+                            </div>
+                        </div>
+                        <div class="symposium-date-large">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <span class="symp-label">Expected Attendance</span>
+                                <span class="symp-value">200+ Researchers</span>
+                            </div>
+                        </div>
+
+                        <div class="symposium-cta">
+                            <a href="assets/documents/symposium-booklet-2027.pdf" class="btn btn-outline"><i class="fas fa-handshake"></i> Sponsorship Booklet</a>
+                            <a href="#" class="btn btn-primary"><i class="fas fa-file-alt"></i> Submit Abstract</a>
+                            <a href="#" class="btn btn-secondary"><i class="fas fa-user-plus"></i> Register</a>
+                        </div>
+                    </div>
+                    <div class="symposium-image">
+                        <img src="assets/images/symposium-current.jpg" alt="Symposium 2027">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Info -->
+            <div id="info" class="symp-info-wrapper">
+                <h3 class="subsection-title">Event Info</h3>
+
+                <!-- About the Symposium -->
+                <div class="symp-about-block">
+                    <h2 class="symp-about-title">13th Annual Research Symposium</h2>
+                    <p>The ChEGSA Annual Research Symposium is a platform for students to present their research to peers and professionals in the community. Every year, graduate students devote precious time to impactful research. At the symposium, we celebrate this exceptional work — a chance to honor our colleagues working diligently through the academic year.</p>
+                    <p>This year, the event will feature poster and oral presentations from both undergraduate and graduate researchers across diverse research areas. We will also host keynote, plenary, and panel talks by academic and industry professionals. We hope you are excited to contribute and be part of this event.</p>
+                    <div class="symp-open-note">
+                        <p><strong>The graduate symposium is open to all STEM students.</strong><br>We welcome abstract submissions from undergraduate and graduate students across fields related to:</p>
+                    </div>
+                    <div class="symp-domains-grid">
+                        <div class="symp-domain-card">
+                            <span class="symp-domain-icon"><i class="fas fa-flask"></i></span>
+                            <h4>Materials</h4>
+                            <p>Polymers, catalysts, energy storage, and related materials research.</p>
+                        </div>
+                        <div class="symp-domain-card">
+                            <span class="symp-domain-icon"><i class="fas fa-shield-alt"></i></span>
+                            <h4>Process Systems &amp; Safety</h4>
+                            <p>Systems engineering, risk analysis, process optimization, and safety.</p>
+                        </div>
+                        <div class="symp-domain-card">
+                            <span class="symp-domain-icon"><i class="fas fa-dna"></i></span>
+                            <h4>Biomolecular &amp; Biomedical</h4>
+                            <p>Systems biology, synthetic biology, biomanufacturing, and biomedical research.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Location, Registration, and Deadlines -->
+                <div class="symp-event-info-block">
+                    <span class="symp-event-info-badge">EVENT INFO</span>
+                    <h2 class="symp-event-info-title">Location, Registration, and Deadlines</h2>
+                    <p class="symp-event-info-subtitle">Quick access links for attendees and speakers.</p>
+
+                    <div class="symp-info-grid">
+                        <!-- Location Card -->
+                        <div class="symp-info-card">
+                            <div class="symp-info-card-header">
+                                <i class="fas fa-map-pin"></i>
+                                <h4>Location</h4>
+                            </div>
+                            <p>2nd floor, Zachary Engineering Education Complex<br>College Station, TX</p>
+                            <a href="#" class="btn btn-sm btn-light symp-parking-btn" target="_blank">Campus Parking Options</a>
+                            <div class="symp-parking-note">
+                                <p><strong>Parking note:</strong> No free parking at the venue.<br>Speakers: please reach out to us for a parking spot.</p>
+                            </div>
+                        </div>
+
+                        <!-- Attendance Registration Card -->
+                        <div class="symp-info-card">
+                            <div class="symp-info-card-header">
+                                <i class="fas fa-check-square"></i>
+                                <h4>Attendance Registration</h4>
+                            </div>
+                            <p class="symp-info-closed">The registration for this event is not open yet.</p>
+                            <p class="symp-info-closed">We will be back with registration link soon.</p>
+                        </div>
+
+                        <!-- Abstract Submission Card -->
+                        <div class="symp-info-card">
+                            <div class="symp-info-card-header">
+                                <i class="fas fa-file-alt"></i>
+                                <h4>Abstract Submission</h4>
+                            </div>
+                            <p>Deadline: <strong>TBD</strong></p>
+                            <p class="symp-info-closed">We are not accepting any abstracts as the deadline for submission is yet to be decided.</p>
+                        </div>
+
+                        <!-- Speaker Registration Card -->
+                        <div class="symp-info-card">
+                            <div class="symp-info-card-header">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <h4>Speaker Registration</h4>
+                            </div>
+                            <p>For confirmed / prospective speakers.</p>
+                            <p class="symp-info-closed">The registration for this event is not open yet.</p>
+                            <p class="symp-info-closed">We will be back with registration link soon.</p>
+                        </div>
+                    </div>
+
+                    <!-- Google Map -->
+                    <div class="symp-map-container">
+                        <iframe src="https://maps.google.com/maps?q=Zachry+Engineering+Education+Complex,+College+Station,+TX&t=&z=17&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Symposium Schedule Overview -->
+            <div class="schedule-preview">
+                <h3 class="subsection-title">Schedule Overview</h3>
+                <div class="schedule-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-time">07:30 – 08:30</div>
+                        <div class="timeline-content">
+                            <h4>Registration & Breakfast</h4>
+                            <p>ZACH 297-298 until Lunch (Screen sharing from ZACH 298 always)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">08:30 – 08:40</div>
+                        <div class="timeline-content">
+                            <h4>Welcome Remarks</h4>
+                            <p>ZACH 297-298</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">08:40 – 09:15</div>
+                        <div class="timeline-content">
+                            <h4>Keynote Address</h4>
+                            <p>ZACH 297-298</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">09:20 – 12:00</div>
+                        <div class="timeline-content">
+                            <h4>Platform Sessions (8 × 20 min talks)</h4>
+                            <p>ZACH 297-298</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">12:00 – 12:30</div>
+                        <div class="timeline-content">
+                            <h4>Lunch</h4>
+                            <p>ZACH 297, 298 and 299 — ZACH 299 wall opens at Noon</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">12:20 – 13:00</div>
+                        <div class="timeline-content">
+                            <h4>Plenary Address</h4>
+                            <p>ZACH 297, 298 (Lunch available in ZACH 299)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">13:00 – 13:10</div>
+                        <div class="timeline-content">
+                            <h4>Q&A with Plenary Speaker</h4>
+                            <p>ZACH 297-298 (Lunch available in ZACH 299)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">13:15 – 14:15</div>
+                        <div class="timeline-content">
+                            <h4>Panel Discussion with Q&A</h4>
+                            <p>ZACH 297-298</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">14:15 – 14:30</div>
+                        <div class="timeline-content">
+                            <h4>Student Recognition Awards, Refreshments & Networking</h4>
+                            <p>Atrium</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">14:30 – 16:00</div>
+                        <div class="timeline-content">
+                            <h4>Concurrent Technical Sessions (3 Tracks, 6 × 15 min talks)</h4>
+                            <p>ZACH 260, 261 and 262</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">16:15 – 17:15</div>
+                        <div class="timeline-content">
+                            <h4>Poster Session</h4>
+                            <p>Atrium</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">17:30 – 17:45</div>
+                        <div class="timeline-content">
+                            <h4>Symposium Awards Ceremony & Closing Remarks</h4>
+                            <p>ZACH 297, 298, 299 (if available)</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">17:30 – 19:00</div>
+                        <div class="timeline-content">
+                            <h4>Mixer Session, Networking & Career Fair</h4>
+                            <p>Conoco Phillips Atrium</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Symposiums -->
+    <section id="past" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title center">Past Symposiums</h2>
+            <div class="underline center"></div>
+            <p class="section-subtitle">Explore our history of academic excellence</p>
+
+            <div class="past-symposium-grid">
+
+                <!-- 13th Annual — 2026 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2026</span>
+                        <h3>13th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> May 12, 2026</p>
+                            <p><i class="fas fa-map-marker-alt"></i> ZACH 297-299, TAMU</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Josh O'Neal (Lockheed Martin / Kinetic Leadership LLC)</p>
+                            <p><i class="fas fa-microphone"></i> Plenary: Dr. Steve Putna (VP, Texas A&M University System)</p>
+                            <p><i class="fas fa-chalkboard"></i> 24 Oral (6 Platform + 18 Concurrent) &amp; 28 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Best Platform Session Talk:</strong> Toufik Ahmed</li>
+                                <li><strong>Best Materials Concurrent Talk:</strong> Siddhesh Borkar</li>
+                                <li><strong>Best Process Systems & Safety Talk:</strong> Dhananjay Swamy</li>
+                                <li><strong>Best Biomolecular & Biomaterials Talk:</strong> Romit Bishayi</li>
+                                <li><strong>Best Graduate Poster:</strong> Zhane Ann Tizon</li>
+                                <li><strong>Best Undergraduate Poster:</strong> Adelie Lorge</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2026.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/11mL-dLPCcNiLpx3VaohFO_te83Cw2O7F?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 12th Annual — 2025 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2025</span>
+                        <h3>12th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> April 3, 2025</p>
+                            <p><i class="fas fa-map-marker-alt"></i> ZACH 297-299, TAMU</p>
+                            <p><i class="fas fa-microphone"></i> Opening Remarks: Dr. Micah Green (CHEN)</p>
+                            <p><i class="fas fa-microphone"></i> Guest Lecture: Dr. Mike Reynolds (Shell)</p>
+                            <p><i class="fas fa-chalkboard"></i> 23 Oral, 11 Graduate Poster &amp; 5 Undergraduate Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Advanced Materials & Nanotech:</strong> Laura Hoagland</li>
+                                <li><strong>Health & Bioengineering:</strong> Siddhi Kotnis</li>
+                                <li><strong>PSE & Data Science:</strong> Daniel Riberio</li>
+                                <li><strong>Best Graduate Poster:</strong> Siddhesh Borkar</li>
+                                <li><strong>Best Undergraduate Poster:</strong> Cynthia Anderson</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2025.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/16XV7AQ04bXOarxi7O_BOoDDZ6EwhD6Ug?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 11th Annual — 2024 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2024</span>
+                        <h3>11th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 7, 2024</p>
+                            <p><i class="fas fa-map-marker-alt"></i> MSC 2400-2406, TAMU</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Mark Barteau (CHEN, TAMU)</p>
+                            <p><i class="fas fa-microphone"></i> Plenary: Dr. Mike Reynolds (Shell)</p>
+                            <p><i class="fas fa-chalkboard"></i> 21 Oral &amp; 10 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Advanced Materials & Nanotech:</strong> Denis Johnson</li>
+                                <li><strong>Health & Bioengineering:</strong> Siddhant Gulati</li>
+                                <li><strong>PSE & Data Science:</strong> Tanaya Mondal</li>
+                                <li><strong>Best Poster:</strong> Sahithi Srijana Akundi</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2024.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1M8j9MWn8HLeMXmD12OMaCl_dBBwD6UmW?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 10th Annual — 2023 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2023</span>
+                        <h3>10th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 6, 2023</p>
+                            <p><i class="fas fa-map-marker-alt"></i> MSC, TAMU, College Station, TX</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Shyamal Bej (Shell) &amp; Dr. Daniel A. Hickman (Dow)</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Advanced Materials & Nanotech:</strong> Eugenie Marie Pranada</li>
+                                <li><strong>Engineering Principles & Applications:</strong> Colson Johnson</li>
+                                <li><strong>Health & Bioengineering:</strong> Qiang Hu</li>
+                                <li><strong>Safety Engineering:</strong> Sankhadeep Sarkar</li>
+                                <li><strong>Poster Session:</strong> Dustin Kenefake</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2023.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <!-- <a href="#" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a> -->
+                    </div>
+                </div>
+
+                <!-- 9th Annual — 2022 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2022</span>
+                        <h3>9th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 31, 2022</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Rudder Tower, TAMU, College Station, TX</p>
+                            <p><i class="fas fa-users"></i> 150+ Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Mark A. Barteau (TAMU)</p>
+                            <p><i class="fas fa-chalkboard"></i> 21 Oral &amp; 13 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Health & Bioengineering:</strong> Anirudh Gairola</li>
+                                <li><strong>Process Systems & Data Science:</strong> Dustin Kenefake</li>
+                                <li><strong>Advanced Materials & Nanotech:</strong> Huaixuan Cao</li>
+                                <li><strong>Poster:</strong> Razeen Shaikh</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2022.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1O6ztfC8pgRrjgIT5CVVgOQMJjIJe48LH?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 8th Annual — 2021 (Virtual) -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2021</span>
+                        <h3>8th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 8, 2021</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Virtual Session (COVID-19)</p>
+                            <p><i class="fas fa-users"></i> 100+ Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynotes: Dr. Martin Sentmanat &amp; Dr. Faisal Khan (TAMU)</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li>Akhilesh Gandhi</li>
+                                <li>Jia Quan Su</li>
+                                <li>Pallavi Kumari</li>
+                                <li>Puboja Purakayastha</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <!-- <a href="#" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a> -->
+                    </div>
+                </div>
+
+                <!-- 7th Annual — 2020 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2020</span>
+                        <h3>7th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 6, 2020</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Memorial Student Center, TAMU</p>
+                            <p><i class="fas fa-users"></i> 100+ Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Joseph B. Powell (Shell)</p>
+                            <p><i class="fas fa-chalkboard"></i> 30 Oral &amp; 15 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Oral:</strong> Rui Sun, Opeyemi Olokede, Christopher Gordon</li>
+                                <li><strong>Poster:</strong> Rushant Sabnis, Fanglue Wu, Stefanos Baratsas, Ahmed Badreldin</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2020.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1nrDDE-eVv0w0UEetTkhQq4IXGZzErtMA?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6th Annual — 2019 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2019</span>
+                        <h3>6th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 8, 2019</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Memorial Student Center, TAMU</p>
+                            <p><i class="fas fa-users"></i> 90+ Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Vikram Gopal (Ascend)</p>
+                            <p><i class="fas fa-chalkboard"></i> 20 Oral &amp; 12 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Oral:</strong> William Tso (1st), Burcu Beykal (2nd), Kathy Rhee (3rd)</li>
+                                <li><strong>Poster:</strong> Katsuri Sarang (1st), Xiaofei (2nd), Donghean Lee (3rd)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2019.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="assets/documents/abstract-booklet-2019.pdf" class="btn btn-sm btn-outline">
+                            <i class="fas fa-file-alt"></i> Abstract Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/17UYiIpjl0Q8B5TK0bjw9ZDUtEd1mRO2o?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5th Annual — 2018 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2018</span>
+                        <h3>5th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 9, 2018</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Memorial Student Center, TAMU</p>
+                            <p><i class="fas fa-users"></i> 130+ Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Scott Armentrout (Eastman Chemical)</p>
+                            <p><i class="fas fa-chalkboard"></i> 24 Oral &amp; 35 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Oral:</strong> Glenn Zeng (1st), Burcu Beykal (2nd), Justin Katz (3rd)</li>
+                                <li><strong>Poster:</strong> Jingze Sun (1st), Patrick M. Lathrop (2nd), Shuang Qin (3rd)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2018.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="assets/documents/abstract-booklet-2018.pdf" class="btn btn-sm btn-outline">
+                            <i class="fas fa-file-alt"></i> Abstract Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1IQn5sY6eCc2A82AK44C265VCBW-Nfjas?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4th Annual — 2017 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2017</span>
+                        <h3>4th Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 10, 2017</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Memorial Student Center, TAMU</p>
+                            <p><i class="fas fa-users"></i> 150+ Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Angela Summers (SIS-TECH Solution)</p>
+                            <p><i class="fas fa-chalkboard"></i> 20 Oral &amp; 41 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Oral:</strong> Ravi Chawla (1st), Pilar Suarez-Martinez (2nd), Hyosung An (3rd)</li>
+                                <li><strong>Poster:</strong> Touseef Habib (1st), Dali Huang (2nd), Akshi Singla (3rd)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="assets/documents/symposium-booklet-2017.pdf" class="btn btn-sm btn-primary">
+                            <i class="fas fa-book"></i> Program Book
+                        </a>
+                        <a href="assets/documents/abstract-booklet-2017.pdf" class="btn btn-sm btn-outline">
+                            <i class="fas fa-file-alt"></i> Abstract Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1cVTPLiJCy_pmOMsuDqgCn8FEHfnz0B81?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3rd Annual — 2016 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2016</span>
+                        <h3>3rd Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 11, 2016</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Memorial Student Center, TAMU</p>
+                            <p><i class="fas fa-users"></i> 200+ Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Norman E. Byrne (Dow Oil, Gas & Mining R&D)</p>
+                            <p><i class="fas fa-chalkboard"></i> 24 Oral &amp; 61 Poster Presentations</p>
+                        </div>
+                        <div class="symposium-card-winners">
+                            <h4><i class="fas fa-trophy"></i> Winners</h4>
+                            <ul>
+                                <li><strong>Oral:</strong> Holly Butcher, Jonathan Raftery, Narendra Kumar, Yannis Guzman</li>
+                                <li><strong>Poster:</strong> Jianping Li, Salih Demirel, Xiayun Huang, Fei Li, Melis Onel</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        </a>
+                        <a href="assets/documents/abstract-booklet-2016.pdf" class="btn btn-sm btn-outline">
+                            <i class="fas fa-file-alt"></i> Abstract Book
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1WR47FshtuAwOBTmPx62kZ12nHN-qIsbM?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2nd Annual — 2015 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2015</span>
+                        <h3>2nd Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> March 13, 2015</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Memorial Student Center, TAMU</p>
+                            <p><i class="fas fa-users"></i> 172 Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Joe Powell (Shell)</p>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <!-- <a href="#" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a> -->
+                    </div>
+                </div>
+
+                <!-- 1st Annual — 2014 -->
+                <div class="symposium-card">
+                    <div class="symposium-card-header">
+                        <span class="symposium-year">2014</span>
+                        <h3>1st Annual Research Symposium</h3>
+                    </div>
+                    <div class="symposium-card-body">
+                        <div class="symposium-card-details">
+                            <p><i class="fas fa-calendar"></i> April 4, 2014</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Memorial Student Center, TAMU</p>
+                            <p><i class="fas fa-users"></i> 140 Attendees</p>
+                            <p><i class="fas fa-microphone"></i> Keynote: Dr. Liz McDaniel (VP, Huntsman)</p>
+                        </div>
+                    </div>
+                    <div class="symposium-card-footer">
+                        <a href="https://drive.google.com/drive/folders/1ykdQ4Z8WmWhHIarVdK5vhet50UxRZTZu?usp=drive_link" class="btn btn-sm btn-outline">
+                            <i class="fas fa-images"></i> Photo Gallery
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Know Before You Go (Archived) -->
+    <!-- <section id="know-before" class="section section-gray">
+        <div class="container">
+            <div class="archive-notice">
+                <i class="fas fa-archive"></i>
+                <h3>Know Before You Go - Archived</h3>
+                <p>Information for the upcoming symposium will be posted here closer to the event date. Check back soon for details on parking, dress code, schedule, and what to bring.</p>
+                <a href="#current" class="btn btn-outline">View Upcoming Symposium Info</a>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col"><img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA" class="footer-logo"><p>Chemical Engineering Graduate Student Association at Texas A&M University</p><div class="footer-social"><a href="https://www.linkedin.com/school/chegsatamu/home/" target="_blank"><i class="fab fa-linkedin-in"></i></a><a href="https://www.instagram.com/chegsatamu" target="_blank"><i class="fab fa-instagram"></i></a><a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i></a></div></div>
+                <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="events.html">Events</a></li><li><a href="symposium.html">Symposium</a></li><li><a href="resources.html">Resources</a></li><li><a href="merchandise.html">Merchandise</a></li></ul></div>
+                <div class="footer-col"><h4>Resources</h4><ul><li><a href="resources.html#current-students">Current Students</a></li><li><a href="resources.html#prospective">Prospective Students</a></li><li><a href="blog.html#newsletter">Newsletter</a></li></ul></div>
+                <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i> chen-chegsa@tamu.edu</a></li><li><i class="fas fa-map-marker-alt"></i> College Station, TX</li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 ChEGSA - Texas A&M University. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | ChEGSA - Texas A&M</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header id="main-header">
+    <nav class="menu-ribbon" id="main-nav">
+        <div class="container nav-wrapper">
+            <!-- Logo now inside the nav ribbon -->
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA Logo" class="main-logo">
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item"><a href="index.html">Home</a></li>
+                        <li class="nav-item has-dropdown"><a href="about.html">About Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="about.html#mission">Our Mission</a></li><li><a href="about.html#leadership">Leadership</a></li><li><a href="about.html#advisory">Advisory Committee</a></li></ul>
+                        </li>
+                        <li class="nav-item active has-dropdown"><a href="blog.html">Blog <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="blog.html#student-spotlights">Student Spotlights</a></li><li><a href="blog.html#alumni-highlights">Alumni Highlights</a></li><li><a href="blog.html#newsletter">Newsletter</a></li></ul>
+                        </li>
+                        <li class="nav-item"><a href="events.html">Events</a></li>
+                            <!-- <ul class="dropdown">
+                                <li><a href="events.html#upcoming">Upcoming Events</a></li>
+                                <li><a href="events.html#calendar">Calendar</a></li>
+                                <li><a href="events.html#past">Past Events Archive</a></li>
+                            </ul> -->
+                        <li class="nav-item has-dropdown"><a href="symposium.html">Symposium <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="symposium.html#current">Upcoming Symposium</a></li><li><a href="symposium.html#info">Event Info</a></li><li><a href="symposium.html#past">Past Symposiums</a></li></ul>
+                        </li>
+                        <li class="nav-item has-dropdown"><a href="resources.html">Resources <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="resources.html#current-students">Current Students</a></li><li><a href="resources.html#prospective">Prospective Students</a></li><li><a href="resources.html#faculty">Faculty & Staff</a></li></ul>
+                        </li>
+                        <li class="nav-item"><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('assets/images/blog-banner.jpg');">
+        <div class="banner-overlay"></div>
+        <div class="container">
+            <h1>Blog</h1>
+            <p>News, stories, and updates from the ChEGSA community</p>
+        </div>
+    </section>
+
+    <!-- Student Spotlights Section -->
+    <section class="section" id="student-spotlights">
+        <div class="container">
+            <h2 class="section-title">Student Spotlights</h2>
+            <div class="underline"></div>
+            <div class="blog-grid" id="spotlightGrid"></div>
+            <div class="load-more-wrapper" id="spotlightLoadMore" style="display:none;">
+                <button class="btn btn-primary load-more-btn" data-target="spotlightGrid">Load More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alumni Highlights Section -->
+    <section class="section section-gray" id="alumni-highlights">
+        <div class="container">
+            <h2 class="section-title">Alumni Highlights</h2>
+            <div class="underline"></div>
+            <div class="blog-grid" id="alumniGrid"></div>
+            <div class="load-more-wrapper" id="alumniLoadMore" style="display:none;">
+                <button class="btn btn-primary load-more-btn" data-target="alumniGrid">Load More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section" id="newsletter">
+        <div class="container">
+            <h2 class="section-title">Newsletter</h2>
+            <div class="underline"></div>
+            <p class="section-subtitle">Browse our monthly newsletters to stay informed about ChEGSA activities</p>
+            <div class="newsletter-grid">
+                <div class="newsletter-card">
+                    <div class="newsletter-icon"><i class="fas fa-newspaper"></i></div>
+                    <h4>November 2026</h4>
+                    <p>3MT Finals, November spotlights &amp; October event recaps.</p>
+                    <a href="newsletters/november-2026.html" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</a>
+                </div>
+                <div class="newsletter-card">
+                    <div class="newsletter-icon"><i class="fas fa-newspaper"></i></div>
+                    <h4>October 2026</h4>
+                    <p>Industry Series ft. Albemarle, safety quiz &amp; research recap.</p>
+                    <a href="newsletters/october-2026.html" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</a>
+                </div>
+                <div class="newsletter-card">
+                    <div class="newsletter-icon"><i class="fas fa-newspaper"></i></div>
+                    <h4>September 2026</h4>
+                    <p>Fall welcome dinner, Safety Corner quiz &amp; social recap.</p>
+                    <a href="newsletters/september-2026.html" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</a>
+                </div>
+                <div class="newsletter-card">
+                    <div class="newsletter-icon"><i class="fas fa-newspaper"></i></div>
+                    <h4>August 2026</h4>
+                    <p>Welcome back edition, new student orientation &amp; summer highlights.</p>
+                    <a href="newsletters/august-2026.html" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</a>
+                </div>
+                <div class="newsletter-card">
+                    <div class="newsletter-icon"><i class="fas fa-newspaper"></i></div>
+                    <h4>July 2026</h4>
+                    <p>Summer research updates, internship spotlights &amp; upcoming events.</p>
+                    <a href="newsletters/july-2026.html" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</a>
+                </div>
+                <div class="newsletter-card">
+                    <div class="newsletter-icon"><i class="fas fa-newspaper"></i></div>
+                    <h4>June 2026</h4>
+                    <p>End-of-semester wrap-up, graduation celebrations &amp; summer plans.</p>
+                    <a href="newsletters/june-2026.html" target="_blank" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Single Post View (hidden by default) -->
+    <section class="section" id="blog-single" style="display: none;">
+        <div class="container">
+            <button class="btn btn-sm btn-outline blog-back" id="blogBack">
+                <i class="fas fa-arrow-left"></i> Back to Blog
+            </button>
+            <article class="blog-post" id="blogPost">
+                <!-- Populated dynamically by JS -->
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA" class="footer-logo">
+                    <p>Chemical Engineering Graduate Student Association at Texas A&M University</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/school/chegsatamu/home/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/chegsatamu" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="events.html">Events</a></li><li><a href="symposium.html">Symposium</a></li><li><a href="resources.html">Resources</a></li><li><a href="merchandise.html">Merchandise</a></li></ul></div>
+                <div class="footer-col"><h4>Resources</h4><ul><li><a href="resources.html#current-students">Current Students</a></li><li><a href="resources.html#prospective">Prospective Students</a></li><li><a href="blog.html#newsletter">Newsletter</a></li></ul></div>
+                <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i> chen-chegsa@tamu.edu</a></li><li><i class="fas fa-map-marker-alt"></i> College Station, TX</li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 ChEGSA - Texas A&M University. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+    <script>
+    // ============================================
+    // ChEGSA Blog Engine — renders posts by category
+    // ============================================
+    (function() {
+        const POSTS_PER_PAGE = 6;
+        let allPosts = [];
+
+        // Section references
+        const sections = {
+            'Student Spotlight': {
+                grid: document.getElementById('spotlightGrid'),
+                loadMore: document.getElementById('spotlightLoadMore'),
+                displayed: 0,
+                posts: []
+            },
+            'Alumni Highlight': {
+                grid: document.getElementById('alumniGrid'),
+                loadMore: document.getElementById('alumniLoadMore'),
+                displayed: 0,
+                posts: []
+            }
+        };
+
+        const spotlightSection = document.getElementById('student-spotlights');
+        const alumniSection = document.getElementById('alumni-highlights');
+        const newsletterSection = document.getElementById('newsletter');
+        const singleSection = document.getElementById('blog-single');
+        const postContainer = document.getElementById('blogPost');
+        const backBtn = document.getElementById('blogBack');
+
+        // Fetch and initialize
+        fetch('data/blog-posts.json')
+            .then(r => r.json())
+            .then(posts => {
+                allPosts = posts.sort((a, b) => new Date(b.date) - new Date(a.date));
+                // Split by category
+                sections['Student Spotlight'].posts = allPosts.filter(p => p.category === 'Student Spotlight');
+                sections['Alumni Highlight'].posts = allPosts.filter(p => p.category === 'Alumni Highlight');
+                // Render each section
+                renderSection('Student Spotlight');
+                renderSection('Alumni Highlight');
+                // Now that posts are loaded, check if URL has a #post- hash
+                checkInitialHash();
+            })
+            .catch(err => {
+                Object.values(sections).forEach(s => {
+                    s.grid.innerHTML = '<p style="text-align:center;color:#888;grid-column:1/-1;">Posts coming soon.</p>';
+                });
+            });
+
+        function renderSection(category) {
+            var sec = sections[category];
+            var batch = sec.posts.slice(sec.displayed, sec.displayed + POSTS_PER_PAGE);
+            batch.forEach(function(post) {
+                var card = document.createElement('article');
+                card.className = 'blog-card';
+                card.setAttribute('data-id', post.id);
+                var catClass = post.category.toLowerCase().replace(/\s+/g, '-');
+                var dateStr = new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+                card.innerHTML =
+                    '<div class="blog-card-img">' +
+                        '<img src="' + post.image + '" alt="' + post.title + '"' + (post.imagePosition ? ' style="object-position: ' + post.imagePosition + '"' : '') + '>' +
+                        '<span class="blog-category ' + catClass + '">' + post.category + '</span>' +
+                    '</div>' +
+                    '<div class="blog-card-body">' +
+                        '<div class="blog-meta"><span><i class="far fa-calendar"></i> ' + dateStr + '</span></div>' +
+                        '<h3>' + post.title + '</h3>' +
+                        '<p>' + post.excerpt + '</p>' +
+                        '<a href="#post-' + post.id + '" class="read-more" data-id="' + post.id + '">Read More →</a>' +
+                    '</div>';
+                sec.grid.appendChild(card);
+            });
+            sec.displayed += batch.length;
+            sec.loadMore.style.display = sec.displayed >= sec.posts.length ? 'none' : 'block';
+        }
+
+        // Load More buttons
+        document.querySelectorAll('.load-more-btn').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var targetId = this.getAttribute('data-target');
+                if (targetId === 'spotlightGrid') renderSection('Student Spotlight');
+                else if (targetId === 'alumniGrid') renderSection('Alumni Highlight');
+            });
+        });
+
+        // Open single post (delegated on both grids)
+        function handleReadMore(e) {
+            var link = e.target.closest('.read-more');
+            if (!link) return;
+            e.preventDefault();
+            var postId = link.getAttribute('data-id');
+            var post = allPosts.find(function(p) { return p.id === postId; });
+            if (!post) return;
+            history.pushState(null, '', '#post-' + postId);
+            showPost(post);
+        }
+        document.getElementById('spotlightGrid').addEventListener('click', handleReadMore);
+        document.getElementById('alumniGrid').addEventListener('click', handleReadMore);
+
+        // Back button
+        backBtn.addEventListener('click', function() {
+            singleSection.style.display = 'none';
+            spotlightSection.style.display = 'block';
+            alumniSection.style.display = 'block';
+            newsletterSection.style.display = 'block';
+            history.replaceState(null, '', window.location.pathname);
+            window.scrollTo({ top: spotlightSection.offsetTop - 80, behavior: 'smooth' });
+        });
+
+        function showPost(post, skipScroll) {
+            var dateStr = new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+            var catClass = post.category.toLowerCase().replace(/\s+/g, '-');
+            postContainer.innerHTML =
+                '<span class="blog-category ' + catClass + '" style="display:inline-block;margin-bottom:15px;">' + post.category + '</span>' +
+                '<h1 class="blog-post-title">' + post.title + '</h1>' +
+                '<div class="blog-post-meta">' +
+                    '<span><i class="far fa-calendar"></i> ' + dateStr + '</span>' +
+                    '<span><i class="far fa-user"></i> ' + (post.author || 'ChEGSA') + '</span>' +
+                '</div>' +
+                '<div class="blog-post-image"><img src="' + post.image + '" alt="' + post.title + '"' + (post.imagePosition ? ' style="object-position: ' + post.imagePosition + '"' : '') + '></div>' +
+                '<div class="blog-post-content">' + post.content + '</div>';
+            spotlightSection.style.display = 'none';
+            alumniSection.style.display = 'none';
+            newsletterSection.style.display = 'none';
+            singleSection.style.display = 'block';
+            if (!skipScroll) {
+                window.scrollTo({ top: singleSection.offsetTop - 80, behavior: 'smooth' });
+            } else {
+                window.scrollTo({ top: 0 });
+            }
+        }
+
+        // Handle hash navigation
+        function handleBlogHash() {
+            var hash = window.location.hash;
+
+            // Section hashes
+            if (hash === '#newsletter' || hash === '#student-spotlights' || hash === '#alumni-highlights') {
+                // If single post is showing, close it first
+                singleSection.style.display = 'none';
+                spotlightSection.style.display = 'block';
+                alumniSection.style.display = 'block';
+                newsletterSection.style.display = 'block';
+
+                var target = document.querySelector(hash);
+                if (target) {
+                    setTimeout(function() {
+                        var headerOffset = document.getElementById('main-header') ? document.getElementById('main-header').offsetHeight : 60;
+                        var pos = target.getBoundingClientRect().top + window.pageYOffset - headerOffset - 20;
+                        window.scrollTo({ top: pos, behavior: 'smooth' });
+                    }, 300);
+                }
+                return;
+            }
+
+            // Individual post hashes: #post-{id}
+            if (hash.indexOf('#post-') === 0) {
+                var postId = hash.substring(6); // remove '#post-'
+                var post = allPosts.find(function(p) { return p.id === postId; });
+                if (post) {
+                    showPost(post, true);
+                }
+            }
+        }
+
+        // Check hash after posts are loaded
+        function checkInitialHash() {
+            if (window.location.hash) handleBlogHash();
+        }
+
+        window.addEventListener('hashchange', handleBlogHash);
+    })();
+    </script>
+</body>
+</html>

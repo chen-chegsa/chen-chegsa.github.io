@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChEGSA | Texas A&M University</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <img src="assets/images/logos/chegsa-logo.png" alt="Loading" class="loader-logo">
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="main-header">
+    <nav class="menu-ribbon" id="main-nav">
+        <div class="container nav-wrapper">
+            <!-- Logo inside the nav ribbon -->
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA Logo" class="main-logo">
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item active"><a href="index.html">Home</a></li>
+                        <li class="nav-item has-dropdown"><a href="about.html">About Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="about.html#mission">Our Mission</a></li><li><a href="about.html#leadership">Leadership</a></li><li><a href="about.html#advisory">Advisory Committee</a></li></ul>
+                        </li>
+                        <li class="nav-item has-dropdown"><a href="blog.html">Blog <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="blog.html#student-spotlights">Student Spotlights</a></li><li><a href="blog.html#alumni-highlights">Alumni Highlights</a></li><li><a href="blog.html#newsletter">Newsletter</a></li></ul>
+                        </li>
+                        <li class="nav-item"><a href="events.html">Events</a></li>
+                            <!-- <ul class="dropdown">
+                                <li><a href="events.html#upcoming">Upcoming Events</a></li>
+                                <li><a href="events.html#calendar">Calendar</a></li>
+                                <li><a href="events.html#past">Past Events Archive</a></li>
+                            </ul> -->
+                        <li class="nav-item has-dropdown"><a href="symposium.html">Symposium <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="symposium.html#current">Upcoming Symposium</a></li><li><a href="symposium.html#info">Event Info</a></li><li><a href="symposium.html#past">Past Symposiums</a></li></ul>
+                        </li>
+                        <li class="nav-item has-dropdown"><a href="resources.html">Resources <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown"><li><a href="resources.html#current-students">Current Students</a></li><li><a href="resources.html#prospective">Prospective Students</a></li><li><a href="resources.html#faculty">Faculty & Staff</a></li></ul>
+                        </li>
+                        <li class="nav-item"><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </div>
+        </nav>
+    </header>
+
+    <!-- Hero / Image Gallery -->
+    <section id="hero">
+        <div class="hero-slider" id="heroSlider">
+            <div class="slide active" style="background-image: url('assets/images/hero-1.png');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" style="background-image: url('assets/images/hero-2.jpg');">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" style="background-image: url('assets/images/hero-3.jpg');">
+                <div class="slide-overlay"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1>Chemical Engineering Graduate Student Association</h1>
+            <p>Texas A&M University</p>
+            <div class="hero-btns">
+                <a href="#intro" class="btn btn-primary">Learn More</a>
+                <a href="events.html" class="btn btn-outline-light">View Events</a>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button id="prevSlide" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button id="nextSlide" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Brief Intro -->
+    <section id="intro" class="section">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-text">
+                    <h2 class="section-title">Welcome to ChEGSA</h2>
+                    <div class="underline"></div>
+                    <p>The Chemical Engineering Graduate Student Association (ChEGSA) at Texas A&M University is dedicated to fostering a vibrant community among graduate students in the Artie McFerrin Department of Chemical Engineering.</p>
+                    <p>We organize professional development events, social gatherings, and academic symposiums to enhance the graduate school experience. Our mission is to promote academic excellence, professional growth, and social connections.</p>
+                    <div class="stats-row">
+                        <div class="stat">
+                            <span class="stat-num" data-target="200">0</span>+
+                            <span class="stat-label">Members</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num" data-target="50">0</span>+
+                            <span class="stat-label">Events/Year</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num" data-target="15">0</span>+
+                            <span class="stat-label">Committees</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="intro-image">
+                    <img src="assets/images/group-photo.jpg" alt="ChEGSA Members">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Preview - 3 Categories -->
+    <section id="events-preview" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title center">Our Events</h2>
+            <div class="underline center"></div>
+            <p class="section-subtitle">Discover what's happening at ChEGSA</p>
+
+            <div class="events-grid">
+                <!-- Social -->
+                <div class="event-card">
+                    <div class="event-card-img">
+                        <img src="assets/images/social-event.jpg" alt="Social Events">
+                        <div class="event-badge social">Social</div>
+                    </div>
+                    <div class="event-card-body">
+                        <div class="event-icon"><i class="fas fa-users"></i></div>
+                        <h3>Social Events</h3>
+                        <p>Game nights, happy hours, cultural celebrations, and community building activities.</p>
+                        <a href="events.html#social" class="btn btn-sm">View Events →</a>
+                    </div>
+                </div>
+
+                <!-- Professional -->
+                <div class="event-card">
+                    <div class="event-card-img">
+                        <img src="assets/images/professional-event.jpg" alt="Professional Events">
+                        <div class="event-badge professional">Professional</div>
+                    </div>
+                    <div class="event-card-body">
+                        <div class="event-icon"><i class="fas fa-briefcase"></i></div>
+                        <h3>Professional Events</h3>
+                        <p>Resume workshops, industry panels, networking sessions, and career development.</p>
+                        <a href="events.html#professional" class="btn btn-sm">View Events →</a>
+                    </div>
+                </div>
+
+                <!-- Symposium -->
+                <div class="event-card">
+                    <div class="event-card-img">
+                        <img src="assets/images/symposium.jpg" alt="Symposium">
+                        <div class="event-badge symposium">Symposium</div>
+                    </div>
+                    <div class="event-card-body">
+                        <div class="event-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>Annual Symposium</h3>
+                        <p>Research presentations, keynote speakers, poster sessions, and academic excellence.</p>
+                        <a href="symposium.html" class="btn btn-sm">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section id="newsletter-cta" class="section cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <h2>Stay Connected with ChEGSA</h2>
+                    <p>Never miss an update on events, opportunities, and news from our community.</p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="https://mailchi.mp/c77fa51ef85e/chegsa-newsletter-signup" class="btn btn-primary btn-lg">
+                        <i class="fas fa-envelope"></i> Subscribe to Newsletter
+                    </a>
+                    <a href="blog.html#newsletter" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-archive"></i> Previous Newsletters
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get In Touch -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title center">Get In Touch</h2>
+            <div class="underline center"></div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links-vertical">
+                        <a href="https://www.linkedin.com/school/chegsatamu/home/" target="_blank" class="social-item">
+                            <div class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="social-text">
+                                <strong>LinkedIn</strong>
+                                <span>Follow for professional updates</span>
+                            </div>
+                        </a>
+                        <a href="https://www.instagram.com/chegsatamu" target="_blank" class="social-item">
+                            <div class="social-icon instagram"><i class="fab fa-instagram"></i></div>
+                            <div class="social-text">
+                                <strong>Instagram</strong>
+                                <span>@chegsatamu</span>
+                            </div>
+                        </a>
+                        <a href="mailto:chen-chegsa@tamu.edu" class="social-item">
+                            <div class="social-icon email"><i class="fas fa-envelope"></i></div>
+                            <div class="social-text">
+                                <strong>Email</strong>
+                                <span> chen-chegsa@tamu.edu</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <h3>Find Us</h3>
+                    <div class="map-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1716.9!2d-96.3455!3d30.6210!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8646835e3b0db10d%3A0x482b4580c498e0a0!2sJack%20E.%20Brown%20Chemical%20Engineering%20Building!5e0!3m2!1sen!2sus"
+                            width="100%" height="300" style="border:0;border-radius:12px;"
+                            allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <p class="address"><i class="fas fa-map-marker-alt"></i> Jack E. Brown Building, 100 Spence St, Texas A&M University, College Station, TX 77843</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/images/logos/chegsa-logo-white.png" alt="ChEGSA" class="footer-logo">
+                    <p>Chemical Engineering Graduate Student Association at Texas A&M University</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/school/chegsatamu/home/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/chegsatamu" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="symposium.html">Symposium</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html#current-students">Current Students</a></li>
+                        <li><a href="resources.html#prospective">Prospective Students</a></li>
+                        <li><a href="blog.html#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:chen-chegsa@tamu.edu"><i class="fas fa-envelope"></i> chen-chegsa@tamu.edu</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> College Station, TX</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ChEGSA - Texas A&M University. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
